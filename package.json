@@ -94,7 +94,7 @@
 		"tailwind-merge": "^3.6.0",
 		"tailwind-variants": "^3.2.2",
 		"unified": "^11.0.5",
-		"vite": "^8.1.6",
+		"vite": "^8.1.7",
 		"zod": "^4.6.6"
 	},
 	"devDependencies": {
