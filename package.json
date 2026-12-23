@@ -28,7 +28,8 @@
 			"dompurify": "^3.4.17",
 			"source-map-js": "^1.2.2",
 			"postcss-selector-parser": "^7.1.6",
-			"cross-spawn": "^7.1.0"
+			"cross-spawn": "^7.1.0",
+			"es-toolkit": "^1.54.0"
 		}
 	},
 	"scripts": {
@@ -94,7 +95,7 @@
 		"tailwind-merge": "^3.6.0",
 		"tailwind-variants": "^3.2.2",
 		"unified": "^11.0.5",
-		"vite": "^8.1.7",
+		"vite": "^8.4.5",
 		"zod": "^4.6.6"
 	},
 	"devDependencies": {
